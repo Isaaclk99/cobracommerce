@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "lib": [
+      "ES2022",
+      "DOM"
+    ],
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "baseUrl": ".",
+    "paths": {
+      "@repo/ui/*": [
+        "packages/ui/*"
+      ],
+      "@repo/config/*": [
+        "packages/config/*"
+      ],
+      "@repo/db/*": [
+        "packages/db/*"
+      ]
+    }
+  }
+}

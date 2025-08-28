@@ -1,0 +1,19 @@
+# Dependencies
+node_modules
+.pnp.*
+
+# Build / Cache
+.next
+dist
+build
+out
+.eslintcache
+turbo
+
+# Env
+.env
+.env.*.local
+
+# OS
+.DS_Store
+Thumbs.db

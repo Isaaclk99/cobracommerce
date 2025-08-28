@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+  <title>Cart · E‑Commerce (Cobra)</title>
+  
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <link rel="stylesheet" href="./assets/css/styles.css"/>
+  <script src="./assets/js/store.js" defer></script>
+
+  <script src="./assets/js/cart.js" defer></script>
+</head>
+<body>
+  <header class="header" id="app-header"></header>
+  <div class="container">
+    <h2>Your Cart</h2>
+    <table class="table">
+      <thead><tr><th>Item</th><th>Price</th><th>Qty</th><th>Total</th><th></th></tr></thead>
+      <tbody id="cart-body"></tbody>
+    </table>
+    <div id="cart-summary" class="card" style="margin-top:16px"></div>
+  </div>
+  <footer class="footer">LocalStorage cart · simple totals.</footer>
+</body>
+</html>

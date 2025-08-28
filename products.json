@@ -1,0 +1,23 @@
+[
+  {
+    "id": "sku_tshirt",
+    "title": "Basic T\u2011Shirt",
+    "priceUSD": 20,
+    "image": "https://picsum.photos/id/100/600/400",
+    "description": "Soft cotton tee available in multiple sizes."
+  },
+  {
+    "id": "sku_mug",
+    "title": "Ceramic Coffee Mug",
+    "priceUSD": 12,
+    "image": "https://picsum.photos/id/30/600/400",
+    "description": "Dishwasher safe, 350ml capacity."
+  },
+  {
+    "id": "sku_bag",
+    "title": "Canvas Tote Bag",
+    "priceUSD": 18,
+    "image": "https://picsum.photos/id/1080/600/400",
+    "description": "Reusable eco\u2011friendly tote for daily use."
+  }
+]
